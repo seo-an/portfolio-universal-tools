@@ -1,0 +1,13 @@
+[project]
+name = "kosha"
+version = "0.1.0"
+description = "Independent reusable Python tools for everyday tasks and automation"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.optional-dependencies]
+analysis = []
+pdf = ["pypdf==7.2.0"]
+
+[tool.uv]
+package = false
